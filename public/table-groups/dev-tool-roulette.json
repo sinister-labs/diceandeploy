@@ -1,0 +1,189 @@
+{
+  "name": "Dev Tool Roulette (konsistent v2)",
+  "tables": [
+    {
+      "id": "A",
+      "name": "Tool Category",
+      "die": "W12",
+      "entries": [
+        { "roll": 1, "label": "VS Code Extension", "description": "Eine Erweiterung für Visual Studio Code, die über Dateien und Editor-Kontext arbeitet." },
+        { "roll": 2, "label": "CLI Tool", "description": "Ein Terminal-Tool, das lokal gegen Dateien, Logs oder Artefakte läuft." },
+        { "roll": 3, "label": "Browser UI Tool", "description": "Ein Tool im Browser (Webapp/Extension/DevTools), das mit Paste/Upload/URLs/Exports arbeitet." },
+        { "roll": 4, "label": "Git Hook Tool", "description": "Ein Tool, das bei Git-Operationen auf lokalen Änderungen/Metadata ausgeführt wird." },
+        { "roll": 5, "label": "Linter/Analyzer", "description": "Ein statisches Analyse-Tool, das Findings aus Code/Configs ableitet." },
+        { "roll": 6, "label": "Build Plugin", "description": "Ein Plugin für Build-Tools, das während Build/Bundle Daten erzeugt oder prüft." },
+        { "roll": 7, "label": "Codemod/Refactor Script", "description": "Ein Skript, das Code strukturiert umschreibt und einen Patch erzeugt." },
+        { "roll": 8, "label": "GitHub Action/Bot", "description": "Automatisierung in GitHub, die Reports/Checks aus Repo- oder CI-Artefakten erzeugt." },
+        { "roll": 9, "label": "Local Web App", "description": "Eine lokale Webapp (Local-first), die Daten per Upload/Filesystem/Exports verarbeitet." },
+        { "roll": 10, "label": "Web Dashboard", "description": "Ein Web-Dashboard, das Reports/Artefakte/Logs visualisiert und handlungsfähig macht." },
+        { "roll": 11, "label": "npm Package/Library", "description": "Eine Bibliothek, die als Baustein in anderen Tools oder Pipelines genutzt wird." },
+        { "roll": 12, "label": "Playground/Sandbox", "description": "Ein interaktiver Playground, der Eingaben/Pastes nimmt und Ergebnisse sichtbar macht." }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Problem / Pain Point",
+      "die": "W20",
+      "entries": [
+        { "roll": 1, "label": "Slow Builds", "description": "Builds sind langsam; Ursachen sollen über Logs/Bundle-Stats/Config-Heuristiken sichtbar werden." },
+        { "roll": 2, "label": "Merge Conflicts", "description": "Konflikte sind häufig/schwer; das Tool soll Hotspots und typische Ursachen ableiten." },
+        { "roll": 3, "label": "Code Smells", "description": "Smells häufen sich; das Tool soll sie finden, clustern und priorisieren." },
+        { "roll": 4, "label": "Missing Documentation", "description": "Docs fehlen/veralten; das Tool soll Lücken erkennen und nächste Schritte vorschlagen." },
+        { "roll": 5, "label": "Debug Hell", "description": "Debugging ist zäh; das Tool soll aus Logs/Traces/Repro-Inputs Kontext erzeugen." },
+        { "roll": 6, "label": "Dependency Chaos", "description": "Dependencies sind instabil; das Tool soll Konflikte, Risiken und Update-Pfade erklären." },
+        { "roll": 7, "label": "API Inconsistency", "description": "APIs sind inkonsistent; das Tool soll Regeln/Checks für Konsistenz liefern." },
+        { "roll": 8, "label": "Test Coverage Gaps", "description": "Tests fehlen; das Tool soll riskante Bereiche markieren und Test-Vorschläge strukturieren." },
+        { "roll": 9, "label": "Performance Mysteries", "description": "Performance ist unklar; das Tool soll aus Profilen/Stats klare Hypothesen ableiten." },
+        { "roll": 10, "label": "Context Switching", "description": "Zu viele Tool-Wechsel; das Tool soll Signale bündeln und Fokus herstellen." },
+        { "roll": 11, "label": "Code Review Bottleneck", "description": "Reviews hängen; das Tool soll Zusammenfassungen, Checklisten oder Review-Fokus liefern." },
+        { "roll": 12, "label": "Repetitive Boilerplate", "description": "Boilerplate nervt; das Tool soll Templates/Scaffolds/Codemods bereitstellen." },
+        { "roll": 13, "label": "Error Message Hell", "description": "Fehler sind kryptisch; das Tool soll Ursachen, Kontext und konkrete Next Steps liefern." },
+        { "roll": 14, "label": "Breaking Changes", "description": "Updates brechen Code; das Tool soll Diffs, Migration-Hinweise oder Risk-Flags erzeugen." },
+        { "roll": 15, "label": "Configuration Overload", "description": "Configs eskalieren; das Tool soll Defaults, Konflikte und Vereinfachungen aufzeigen." },
+        { "roll": 16, "label": "Forgotten TODOs", "description": "TODOs verstauben; das Tool soll bündeln, priorisieren und in Aufgaben umwandeln." },
+        { "roll": 17, "label": "Dead Code", "description": "Dead Code wächst; das Tool soll Kandidaten und Abhängigkeitsrisiken markieren." },
+        { "roll": 18, "label": "Onboarding Friction", "description": "Setup/Orientierung dauert; das Tool soll Diagnose, Checks und eine klare Start-Routine bieten." },
+        { "roll": 19, "label": "Production Mysteries", "description": "Prod-Bugs sind schwer; das Tool soll aus Incident-Inputs Repro-Hypothesen ableiten." },
+        { "roll": 20, "label": "Notification Fatigue", "description": "Zu viele Alerts; das Tool soll deduplizieren, priorisieren und als Digest bündeln." }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Target Developer",
+      "die": "W12",
+      "entries": [
+        { "roll": 1, "label": "Solo Indie Dev", "description": "Allein-Entwickler an Side Projects." },
+        { "roll": 2, "label": "Junior Developer", "description": "Anfänger, die klare Hinweise und Lernpfade brauchen." },
+        { "roll": 3, "label": "Senior/Tech Lead", "description": "Erfahrene Devs, die Standards und Review-Qualität treiben." },
+        { "roll": 4, "label": "Open Source Maintainer", "description": "Maintainer, die PRs, Issues und Releases managen." },
+        { "roll": 5, "label": "Frontend Developer", "description": "Fokus auf UI/UX, Browser und Build-Tooling." },
+        { "roll": 6, "label": "Backend Developer", "description": "Fokus auf Server, APIs, Datenmodelle und Services." },
+        { "roll": 7, "label": "DevOps Engineer", "description": "Fokus auf CI/CD, Infra, Observability und Automatisierung." },
+        { "roll": 8, "label": "Full-Stack Developer", "description": "Wechselt pragmatisch zwischen Frontend und Backend." },
+        { "roll": 9, "label": "Mobile Developer", "description": "Fokus auf iOS/Android und Cross-Platform Tooling." },
+        { "roll": 10, "label": "Game Developer", "description": "Fokus auf Pipelines, Assets und Performance." },
+        { "roll": 11, "label": "Data Scientist", "description": "Fokus auf Analyse, ML/AI und Experiment-Workflows." },
+        { "roll": 12, "label": "Freelancer", "description": "Wechselnde Projekte, schnelle Setups und klare Reports." }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Core Mechanic / Approach",
+      "die": "W20",
+      "entries": [
+        { "roll": 1, "label": "Fast Feedback Loop", "description": "Gibt schnelles Feedback bei Input-Änderungen (Save/Paste/Upload) ohne schwere Infrastruktur." },
+        { "roll": 2, "label": "Historical Trends", "description": "Zeigt Entwicklung über Zeit aus Git/Reports/Snapshots." },
+        { "roll": 3, "label": "LLM-Assisted (Optional)", "description": "Optionale LLM-Hilfe via API, aber voll nutzbar ohne KI (Fallback/Heuristiken)." },
+        { "roll": 4, "label": "Visual Graph/Map", "description": "Visualisiert Zusammenhänge aus Inputs als Graph/Map." },
+        { "roll": 5, "label": "Gamification (Local)", "description": "Lokale Achievements/Progress motivieren, ohne Team- oder Online-Zwang." },
+        { "roll": 6, "label": "Shareable Report", "description": "Erzeugt einen klaren Report (Markdown/HTML/JSON), der Entscheidungen unterstützt." },
+        { "roll": 7, "label": "Pattern Matching", "description": "Findet definierte Muster (RegEx/AST) und priorisiert Treffer." },
+        { "roll": 8, "label": "Patch Proposal", "description": "Erzeugt einen Patch-Vorschlag (Diff) statt automatisch zu fixen." },
+        { "roll": 9, "label": "Diff/Compare", "description": "Vergleicht zwei Zustände/Artefakte und hebt relevante Unterschiede hervor." },
+        { "roll": 10, "label": "Smart Search (Heuristic)", "description": "Heuristische Suche/Scoring statt komplexem semantischen Index." },
+        { "roll": 11, "label": "Template/Scaffold", "description": "Generiert Templates/Boilerplate aus klaren Eingaben und Regeln." },
+        { "roll": 12, "label": "Risk Heuristics (Light)", "description": "Schätzt Risiko über einfache Signale (Churn, Komplexität, Hotspots)." },
+        { "roll": 13, "label": "Budget Checks", "description": "Prüft Budgets aus Artefakten (z.B. Bundle Stats) und zeigt Abweichungen verständlich." },
+        { "roll": 14, "label": "Snapshot Compare", "description": "Speichert kleine Snapshots relevanter Daten und vergleicht sie später." },
+        { "roll": 15, "label": "Noise Filtering", "description": "Dedupliziert und clustert Findings zu einem handlungsfähigen Fokus." },
+        { "roll": 16, "label": "Docs Assistant (Light)", "description": "Erzeugt Doc-Stubs/Checklisten und markiert potenziell veraltete Stellen." },
+        { "roll": 17, "label": "Guided Playbook", "description": "Geführter Ablauf (Checkliste/Steps), der sich an Inputs orientiert." },
+        { "roll": 18, "label": "Regression Guard", "description": "Vergleicht vorher/nachher und warnt bei klaren Regressionen in Metrics/Findings." },
+        { "roll": 19, "label": "Aggregation/Summary", "description": "Fasst Findings zu knappen, verwertbaren Zusammenfassungen zusammen." },
+        { "roll": 20, "label": "Rule Engine", "description": "Konfigurierbare Regeln steuern Checks, Priorisierung und Ausgabe." }
+      ]
+    },
+    {
+      "id": "E",
+      "name": "Trigger Mode (Workflow)",
+      "die": "W12",
+      "entries": [
+        { "roll": 1, "label": "On Demand", "description": "Wird manuell gestartet, wenn benötigt." },
+        { "roll": 2, "label": "On Input Change", "description": "Triggert bei Save/Paste/Upload oder Dateiwatch (je nach Tool-Typ)." },
+        { "roll": 3, "label": "On Commit", "description": "Läuft als Hook oder als manueller „Commit-Check“ vor dem Commit." },
+        { "roll": 4, "label": "On PR/Review", "description": "Läuft bei Pull Requests oder simuliert PR-Checks über importierte Diff-Inputs." },
+        { "roll": 5, "label": "On Build Output", "description": "Verarbeitet Build-Logs/Stats als Input (live oder via Upload/Artefakt)." },
+        { "roll": 6, "label": "While Open", "description": "Aktualisiert Ergebnisse, solange das Tool geöffnet ist." },
+        { "roll": 7, "label": "Scheduled Snapshot", "description": "Erzeugt/vergleich Snapshots in einem festen Rhythmus (lokal oder CI)." },
+        { "roll": 8, "label": "On Merge", "description": "Läuft nach Merge oder verarbeitet Merge-Inputs (Diff/History)." },
+        { "roll": 9, "label": "On Release", "description": "Triggert bei Release/Tagging oder verarbeitet Release-Artefakte." },
+        { "roll": 10, "label": "On Incident Input", "description": "Wird mit Incident-Inputs (Logs/Traces) gefüttert und liefert Diagnose." },
+        { "roll": 11, "label": "Pre-flight Check", "description": "Ein kurzer Check vor einer Aktion (Deploy/Publish/Refactor) als bewusstes Gate." },
+        { "roll": 12, "label": "Background Digest", "description": "Sammelt Signale und zeigt sie gebündelt als Digest statt Dauerfeuer." }
+      ]
+    },
+    {
+      "id": "F",
+      "name": "Output Style",
+      "die": "W12",
+      "entries": [
+        { "roll": 1, "label": "Minimal/Quiet", "description": "Zeigt nur Top-Findings und klare Next Steps." },
+        { "roll": 2, "label": "Verbose/Chatty", "description": "Erklärt Ursachen, Beispiele und Alternativen ausführlicher." },
+        { "roll": 3, "label": "Visual Dashboard", "description": "Visualisiert Findings mit klaren, einfachen Charts/Graphen." },
+        { "roll": 4, "label": "List + Drilldown", "description": "Startet mit einer priorisierten Liste und führt dann in Details pro Item." },
+        { "roll": 5, "label": "Inline Context", "description": "Bindet Hinweise direkt an Kontext (Code-Preview/Annotations/Patch-Kommentare)." },
+        { "roll": 6, "label": "Side Panel", "description": "Ein dauerhaft sichtbares Panel mit Filter/Insights." },
+        { "roll": 7, "label": "Overlay/HUD", "description": "Ein leichtes Overlay für schnelle, flüchtige Signale." },
+        { "roll": 8, "label": "Wizard Flow", "description": "Geführter Schritt-für-Schritt-Flow statt großer Oberfläche." },
+        { "roll": 9, "label": "Single Score + Why", "description": "Ein Score als Einstieg, plus kurze Begründung („Why“) und Drilldown." },
+        { "roll": 10, "label": "Report First", "description": "Der primäre Output ist ein exportierbarer Report (Markdown/HTML/JSON)." },
+        { "roll": 11, "label": "Digest Inbox", "description": "Alle Findings landen in einer Inbox, die man abarbeiten kann." },
+        { "roll": 12, "label": "Audio Cues (Optional)", "description": "Optionales Audio-Feedback als Zusatz, immer abschaltbar." }
+      ]
+    },
+    {
+      "id": "G",
+      "name": "Data Source",
+      "die": "W20",
+      "entries": [
+        { "roll": 1, "label": "Git History", "description": "Commits, Branches, Autoren und Timeline (lokal oder über Export)." },
+        { "roll": 2, "label": "Code AST", "description": "AST aus lokalem Code oder aus hochgeladenen Dateien." },
+        { "roll": 3, "label": "Package Dependencies", "description": "package.json, Lockfiles und Dependency-Bäume (Datei/Upload)." },
+        { "roll": 4, "label": "Runtime Profiles", "description": "Importierte Traces/Profiles oder einfache Messdaten aus Runs." },
+        { "roll": 5, "label": "Test Outputs", "description": "Test- und Coverage-Outputs (Datei/CI-Artefakt)." },
+        { "roll": 6, "label": "HTTP/HAR Logs", "description": "HAR/Log-Exports von Requests, Payloads und Latenzen." },
+        { "roll": 7, "label": "File Churn", "description": "Änderungsfrequenz pro Datei aus Git oder Diff-Inputs." },
+        { "roll": 8, "label": "Error Logs", "description": "Stack Traces und Error Logs als Text/Datei." },
+        { "roll": 9, "label": "Type Info", "description": "TypeScript/JSDoc-Typinformationen und Signaturen." },
+        { "roll": 10, "label": "Comments/TODOs", "description": "TODOs, FIXMEs und Docstrings als extrahierte Findings." },
+        { "roll": 11, "label": "Bundle Stats", "description": "Build-Stats (JSON/Report) aus lokalen Builds oder CI-Artefakten." },
+        { "roll": 12, "label": "Memory Metrics", "description": "Importierte Speichermetriken/Profiles oder grobe Indikatoren." },
+        { "roll": 13, "label": "Network Activity", "description": "Trace/Export von Network Activity (HAR/DevTools Export)." },
+        { "roll": 14, "label": "Complexity Metrics", "description": "Komplexitätsmetriken aus Analyse (Nesting, zyklomatisch) als Findings." },
+        { "roll": 15, "label": "Import Graph", "description": "Import-Beziehungen aus Code/Build-Reports." },
+        { "roll": 16, "label": "Env/Config Files", "description": ".env und Config-Dateien als Input für Checks." },
+        { "roll": 17, "label": "CI/CD Logs", "description": "Build-, Test- und Deploy-Logs aus CI (Artefakt/Export)." },
+        { "roll": 18, "label": "Issue Export", "description": "Issues als Export (JSON/CSV) oder sehr leichte GitHub-API-Nutzung." },
+        { "roll": 19, "label": "Review Export", "description": "Review-Kommentare als Export oder sehr leichte GitHub-API-Nutzung." },
+        { "roll": 20, "label": "Local Usage Notes", "description": "Lokale Nutzungsnotizen des Tools (ohne externes Tracking)." }
+      ]
+    },
+    {
+      "id": "X",
+      "name": "Unique Twist / Spice",
+      "die": "W20",
+      "entries": [
+        { "roll": 1, "label": "Meme Generator", "description": "Erzeugt harmlose Memes aus Findings (lokal) als Share-Asset." },
+        { "roll": 2, "label": "Achievement System", "description": "Schaltet Badges für sinnvolle Milestones frei (lokal, ohne Online-Zwang)." },
+        { "roll": 3, "label": "Time Machine (What-if)", "description": "Zeigt einfache What-if-Vergleiche (vor/nach) als kleine Story-Ansicht." },
+        { "roll": 4, "label": "Blame Bingo", "description": "Macht aus Änderungen ein Bingo (humorvoll, ohne echtes Shaming)." },
+        { "roll": 5, "label": "Easter Eggs", "description": "Versteckte, harmlose Gags werden durch bestimmte Aktionen freigeschaltet." },
+        { "roll": 6, "label": "Sound Effects", "description": "Optionale Retro-Sounds für bestimmte Aktionen und Zustände." },
+        { "roll": 7, "label": "Progress Bar Deluxe", "description": "Eine übertrieben gute Progress-UI macht Wartezeiten witzig erträglicher." },
+        { "roll": 8, "label": "Friendly Roasts", "description": "Findings werden als freundliche, konstruktive Roasts formuliert." },
+        { "roll": 9, "label": "Haiku Summary", "description": "Fasst ein Ergebnis als Haiku zusammen (zusätzlich zur Normalansicht)." },
+        { "roll": 10, "label": "Rubber Duck Mode", "description": "Stellt Rückfragen, um das Problem wie einer Ente zu erklären." },
+        { "roll": 11, "label": "Retro ASCII Art", "description": "Ein optionaler ASCII-Render-Modus für Reports/Outputs." },
+        { "roll": 12, "label": "NPC Errors", "description": "Fehlermeldungen kommen als NPC-Bericht (klar und lösungsorientiert)." },
+        { "roll": 13, "label": "Motivational Quotes", "description": "Gibt sparsame, abschaltbare Mini-Zitate zur richtigen Zeit." },
+        { "roll": 14, "label": "Code Tamagotchi", "description": "Ein virtuelles Pet reagiert auf den Zustand der Checks (rein lokal)." },
+        { "roll": 15, "label": "Secret Handshake", "description": "Ein eigener Key-Code schaltet einen Fun-Mode frei (ohne Markenprobleme)." },
+        { "roll": 16, "label": "Story Mode", "description": "Formatiert Ergebnisse als kleine Episoden (zusätzlich zur Normalansicht)." },
+        { "roll": 17, "label": "Scoreboard (Local)", "description": "Ein lokaler Score zeigt Fortschritt über Zeit, ohne Online-Konkurrenz." },
+        { "roll": 18, "label": "Trailer Mode", "description": "Ein Button spielt eine kurze Auto-Demo des Kernflows für Show-and-Tell." },
+        { "roll": 19, "label": "Patch Notes Panel", "description": "Ein kleines In-App-Panel listet die letzten Änderungen als Patch Notes." },
+        { "roll": 20, "label": "Fortune Cookie", "description": "Nach wichtigen Aktionen gibt es einen kurzen, witzigen Fortune-Cookie-Satz." }
+      ]
+    }
+  ]
+}

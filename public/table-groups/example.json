@@ -1,0 +1,82 @@
+{
+  "name": "Beispiel-Tabellen - Minimal Set",
+  "tables": [
+    {
+      "id": "A",
+      "name": "App-Typ",
+      "die": "W6",
+      "entries": [
+        { "roll": 1, "label": "Mobile App", "description": "Native oder plattformübergreifende Mobile-Anwendung." },
+        { "roll": 2, "label": "Web-App", "description": "Browser-basierte Anwendung mit responsivem Design." },
+        { "roll": 3, "label": "Desktop-Tool", "description": "Native Desktop-Anwendung für Produktivität." },
+        { "roll": 4, "label": "CLI-Tool", "description": "Kommandozeilen-Interface für Entwickler." },
+        { "roll": 5, "label": "Browser-Extension", "description": "Erweiterung zur Verbesserung der Browser-Funktionalität." },
+        { "roll": 6, "label": "API-Service", "description": "Backend-Service mit API-Endpoints." }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Zielgruppe",
+      "die": "W8",
+      "entries": [
+        { "roll": 1, "label": "Entwickler", "description": "Tools und Utilities für Softwareentwickler." },
+        { "roll": 2, "label": "Designer", "description": "Kreativ-Tools für UI/UX und Grafikdesigner." },
+        { "roll": 3, "label": "Studenten", "description": "Lern- und Studienhilfen für Bildung." },
+        { "roll": 4, "label": "Gamer", "description": "Utilities und Companions fürs Gaming." },
+        { "roll": 5, "label": "Content Creator", "description": "Tools für YouTuber, Streamer, Blogger." },
+        { "roll": 6, "label": "Kleine Unternehmen", "description": "Business-Management und Produktivitäts-Tools." },
+        { "roll": 7, "label": "Forscher", "description": "Datenanalyse und Research-Tools." },
+        { "roll": 8, "label": "Hobbyisten", "description": "Tools für persönliche Projekte und Hobbys." }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Kernfunktion (1)",
+      "die": "W10",
+      "entries": [
+        { "roll": 1, "label": "Datenvisualisierung", "description": "Charts, Graphen und visuelle Darstellungen von Daten." },
+        { "roll": 2, "label": "Automatisierung", "description": "Wiederholende Aufgaben und Workflows automatisieren." },
+        { "roll": 3, "label": "Echtzeit-Zusammenarbeit", "description": "Mehrere Nutzer arbeiten gleichzeitig zusammen." },
+        { "roll": 4, "label": "Datei-Management", "description": "Dateien effizient organisieren, taggen und suchen." },
+        { "roll": 5, "label": "Benachrichtigungen", "description": "Intelligente Alerts und Erinnerungs-System." },
+        { "roll": 6, "label": "Templates", "description": "Vorgefertigte Templates für schnellen Start." },
+        { "roll": 7, "label": "Export/Import", "description": "Unterstützung mehrerer Dateiformate für Datentransfer." },
+        { "roll": 8, "label": "Suche & Filter", "description": "Leistungsstarke Suche mit erweiterten Filtern." },
+        { "roll": 9, "label": "Anpassung", "description": "Themes, Layouts und Personalisierungs-Optionen." },
+        { "roll": 10, "label": "Integration", "description": "Verbindung mit beliebten Drittanbieter-Services." }
+      ]
+    },
+    {
+      "id": "D2",
+      "name": "Kernfunktion (2)",
+      "die": "W10",
+      "entries": [
+        { "roll": 1, "label": "Offline-Modus", "description": "Funktioniert ohne Internetverbindung mit Sync." },
+        { "roll": 2, "label": "Versionskontrolle", "description": "Änderungen verfolgen und zu älteren Versionen zurückkehren." },
+        { "roll": 3, "label": "Kommentare", "description": "Diskussionen und Feedback direkt im Tool." },
+        { "roll": 4, "label": "Favoriten", "description": "Wichtige Items markieren und schnell zugreifen." },
+        { "roll": 5, "label": "Duplikate erkennen", "description": "Automatisches Finden und Zusammenführen von Duplikaten." },
+        { "roll": 6, "label": "Batch-Verarbeitung", "description": "Mehrere Items gleichzeitig bearbeiten." },
+        { "roll": 7, "label": "Shortcuts & Hotkeys", "description": "Tastaturkürzel für schnelleres Arbeiten." },
+        { "roll": 8, "label": "Drag & Drop", "description": "Intuitive Bedienung durch Ziehen und Ablegen." },
+        { "roll": 9, "label": "Undo/Redo", "description": "Aktionen rückgängig machen und wiederherstellen." },
+        { "roll": 10, "label": "Responsive Design", "description": "Funktioniert perfekt auf allen Geräten." }
+      ]
+    },
+    {
+      "id": "X",
+      "name": "Twist",
+      "die": "W8",
+      "entries": [
+        { "roll": 1, "label": "Retro-Ästhetik", "description": "80er/90er inspiriertes UI-Design." },
+        { "roll": 2, "label": "Gamification", "description": "Punkte, Achievements und Fortschritts-Tracking." },
+        { "roll": 3, "label": "Sprachsteuerung", "description": "Optionale Sprachbefehle und Diktat." },
+        { "roll": 4, "label": "Dark Mode First", "description": "Primär für Dark Mode designed, Light als Alternative." },
+        { "roll": 5, "label": "Tastatur-zentriert", "description": "Umfangreiche Tastatur-Shortcuts, minimale Maus-Nutzung." },
+        { "roll": 6, "label": "Minimalistisches UI", "description": "Extrem einfaches Interface, Fokus auf das Wesentliche." },
+        { "roll": 7, "label": "Easter Eggs", "description": "Versteckte Features und lustige Überraschungen überall." },
+        { "roll": 8, "label": "Open Source", "description": "Vollständig Open-Source mit Community-Beiträgen." }
+      ]
+    }
+  ]
+}

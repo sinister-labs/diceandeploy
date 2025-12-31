@@ -1,0 +1,236 @@
+{
+    "name": "Indie Game Idea Würfeltabellen",
+    "tables": [
+      {
+        "id": "A",
+        "name": "Genre / Rahmen",
+        "die": "W20",
+        "entries": [
+          { "roll": 1, "label": "Roguelite Action", "description": "Runs, zufällige Builds, kurzer Loop, hoher Replay." },
+          { "roll": 2, "label": "Metroidvania", "description": "Erkunden, Backtracking, Abilities als Schlüssel." },
+          { "roll": 3, "label": "Puzzle-Adventure", "description": "Rätselketten, Story-Progress, Setpieces." },
+          { "roll": 4, "label": "Taktik (Grid/Turn-Based)", "description": "Positionierung, Zugökonomie, harte Entscheidungen." },
+          { "roll": 5, "label": "Management / Tycoon", "description": "Aufbauen, optimieren, Engpässe lösen." },
+          { "roll": 6, "label": "Survival (Light)", "description": "Ressourcen, Risiko, sichere vs. lohnende Wege." },
+          { "roll": 7, "label": "Stealth / Infiltration", "description": "Sichtlinien, Timing, minimaler Konflikt." },
+          { "roll": 8, "label": "Narrative Walking Sim", "description": "Atmosphäre, Dialog, Erkundung als Hauptloop." },
+          { "roll": 9, "label": "Deckbuilder", "description": "Kartensynergien, Meta-Entscheidungen, Progress." },
+          { "roll": 10, "label": "Rhythm / Timing", "description": "Input-Fenster, Pattern-Reading, Flow-State." },
+          { "roll": 11, "label": "Platformer Precision", "description": "Bewegung ist Kernskill, klare Lernkurve." },
+          { "roll": 12, "label": "Cozy Sandbox", "description": "Low pressure, Sammeln, Dekorieren, Routine." },
+          { "roll": 13, "label": "Horror (Psych/Atmos)", "description": "Spannung, Ressourcenknappheit, Ungewissheit." },
+          { "roll": 14, "label": "Simulation (Weird)", "description": "Regeln entdecken, emergentes Verhalten." },
+          { "roll": 15, "label": "Arena / Score Attack", "description": "Kurze Sessions, Highscore, Mastery." },
+          { "roll": 16, "label": "Tower Defense (Twist)", "description": "Wellen, Placement, Upgrades, Engpässe." },
+          { "roll": 17, "label": "Investigation / Detective", "description": "Spuren verknüpfen, Hypothesen testen." },
+          { "roll": 18, "label": "Social Deduction (Solo)", "description": "Misstrauen via Systeme, nicht via Spieler." },
+          { "roll": 19, "label": "Physics Toy", "description": "Spaß am System, kurze Ziele, Experimentieren." },
+          { "roll": 20, "label": "Genre-Mashup", "description": "Zwei Genres kombinieren; ein Kern bleibt dominant." }
+        ]
+      },
+      {
+        "id": "B",
+        "name": "Core Loop (Was machst du alle 30 Sekunden?)",
+        "die": "W12",
+        "entries": [
+          { "roll": 1, "label": "Erkunden → Entscheiden → Weiter", "description": "Karte/Level lesen, Route wählen, Konsequenzen tragen." },
+          { "roll": 2, "label": "Sammeln → Kombinieren → Verbessern", "description": "Loot/Materialien, Crafting, iterative Upgrades." },
+          { "roll": 3, "label": "Beobachten → Muster erkennen → Ausführen", "description": "Telegraphs, Pattern, Timing/Precision." },
+          { "roll": 4, "label": "Planen → Platzieren → Welle überstehen", "description": "Setup-Phase, Execution-Phase, Nachjustieren." },
+          { "roll": 5, "label": "Reden → Entscheiden → Beziehung ändern", "description": "Dialog als Mechanik, Zustände/Flags verändern Welt." },
+          { "roll": 6, "label": "Risiko drücken → Belohnung kassieren", "description": "Push-your-luck mit Abbruchpunkten." },
+          { "roll": 7, "label": "Sortieren → Optimieren → Output steigern", "description": "Logistik/Micro-Management mit klaren KPIs." },
+          { "roll": 8, "label": "Verstecken → Umgehen → Ziel sichern", "description": "Line-of-sight, Geräusche, Tools statt Gewalt." },
+          { "roll": 9, "label": "Bauen → Testen → Iterieren", "description": "Player-made Lösungen, kurze Feedbackschleife." },
+          { "roll": 10, "label": "Spur finden → Schlussfolgern → Beschuldigen", "description": "Beweise, Deduktion, Unsicherheit als Feature." },
+          { "roll": 11, "label": "Kämpfen → Looten → Umbauen", "description": "Combat als Reset, Build als Progress." },
+          { "roll": 12, "label": "Routine → Störung → Anpassung", "description": "Cozy Loop mit gelegentlichen, klaren Störereignissen." }
+        ]
+      },
+      {
+        "id": "C",
+        "name": "Spielerrolle / Verb (Dein Haupt-Drive)",
+        "die": "W20",
+        "entries": [
+          { "roll": 1, "label": "Kurator", "description": "Du wählst aus, ordnest, machst Sinn aus Chaos." },
+          { "roll": 2, "label": "Mechaniker", "description": "Du reparierst, justierst, hältst Systeme am Laufen." },
+          { "roll": 3, "label": "Schmuggler", "description": "Du bewegst Dinge durch Grenzen/Regeln." },
+          { "roll": 4, "label": "Gärtner", "description": "Du pflegst Wachstum, Timing und Ressourcen." },
+          { "roll": 5, "label": "Kartograph", "description": "Du entdeckst und markierst, machst Unsichtbares sichtbar." },
+          { "roll": 6, "label": "Inspektor", "description": "Du prüfst, entdeckst Anomalien, entscheidest über Freigaben." },
+          { "roll": 7, "label": "Architekt", "description": "Du baust Strukturen, die andere Prozesse ermöglichen." },
+          { "roll": 8, "label": "Bote", "description": "Du lieferst unter Bedingungen; Route ist Gameplay." },
+          { "roll": 9, "label": "Wächter", "description": "Du schützt, priorisierst, entscheidest wer rein darf." },
+          { "roll": 10, "label": "Schuldenmacher", "description": "Du nimmst Deals an, managst Konsequenzen." },
+          { "roll": 11, "label": "Jäger", "description": "Du trackst Ziele, nutzt Hinweise, führst aus." },
+          { "roll": 12, "label": "Dirigent", "description": "Du koordinierst Einheiten, Timing und Reihenfolgen." },
+          { "roll": 13, "label": "Fälscher", "description": "Du manipulierst Daten/Identitäten/Beweise." },
+          { "roll": 14, "label": "Mediator", "description": "Du löst Konflikte, verhandelst, balancierst Interessen." },
+          { "roll": 15, "label": "Bergung", "description": "Du rettest, recoverst, extrahierst aus Gefahr." },
+          { "roll": 16, "label": "Forscher", "description": "Du experimentierst, lernst Regeln, nutzt Erkenntnisse." },
+          { "roll": 17, "label": "Koch", "description": "Du kombinierst Zutaten/Parameter zu Effekten." },
+          { "roll": 18, "label": "Pilger", "description": "Du reist, erfüllst Rituale, schaltest Pfade frei." },
+          { "roll": 19, "label": "Auditor", "description": "Du deckst Ineffizienz/Betrug auf; Zahlen sind Waffen." },
+          { "roll": 20, "label": "Gefangener", "description": "Du improvisierst mit wenig; Ausbruch als Meta-Ziel." }
+        ]
+      },
+      {
+        "id": "D",
+        "name": "Setting / Welt-Flavor",
+        "die": "W20",
+        "entries": [
+          { "roll": 1, "label": "Unterwasser-Station", "description": "Druck, Enge, Sichtweite, Isolation." },
+          { "roll": 2, "label": "Megacity-Nacht", "description": "Neon, Überwachung, Dichte, Klassen." },
+          { "roll": 3, "label": "Verlassene Freizeitpark-Ruinen", "description": "Vergnügen als Verfall, skurrile Räume." },
+          { "roll": 4, "label": "Post-Post-Apokalypse", "description": "Welt hat sich neu organisiert, nicht nur Ruinen." },
+          { "roll": 5, "label": "Heimgesuchte Bibliothek", "description": "Wissen als Gefahr, Regeln wie Zauber." },
+          { "roll": 6, "label": "Wüsten-Konvoi", "description": "Bewegung, Ressourcen, Sand als Gegner." },
+          { "roll": 7, "label": "Schwebende Inseln", "description": "Vertikalität, Brücken, Absturzrisiko." },
+          { "roll": 8, "label": "U-Bahn-Labyrinth", "description": "Knotenpunkte, Abkürzungen, verlorene Linien." },
+          { "roll": 9, "label": "Bergdorf im Winter", "description": "Kälte, Vorräte, Rituale, Nachbarn." },
+          { "roll": 10, "label": "Kosmischer Frachter", "description": "Crew, Reparaturen, fremde Fracht." },
+          { "roll": 11, "label": "Mikro-Welt (Insektenmaßstab)", "description": "Alltagsobjekte als Biome, große Gefahren." },
+          { "roll": 12, "label": "Mittelalterliche Grenzstadt", "description": "Zölle, Gerüchte, Machtspiele, Märkte." },
+          { "roll": 13, "label": "Biotech-Gewächshaus", "description": "Wachstum, Mutation, Pflege vs. Kontrolle." },
+          { "roll": 14, "label": "Traumarchiv", "description": "Logik weich, Regeln müssen entdeckt werden." },
+          { "roll": 15, "label": "Theater hinter der Bühne", "description": "Aufführung, Masken, Rollenwechsel als Mechanik." },
+          { "roll": 16, "label": "Radioaktive Sumpfzone", "description": "Unsichtbare Risiken, Pfade, Messgeräte." },
+          { "roll": 17, "label": "Zeitkorridor", "description": "Vergangenheit/Zukunft als Räume, Paradoxien." },
+          { "roll": 18, "label": "Gerichtsarchiv (Bürokratie)", "description": "Akten, Stempel, Fristen, Macht durch Papier." },
+          { "roll": 19, "label": "Schneekugel-Diorama", "description": "Kleine Welt, manipulierbar, klare Grenzen." },
+          { "roll": 20, "label": "Zufälliges Setting", "description": "Setting ist austauschbar; Mechanik trägt." }
+        ]
+      },
+      {
+        "id": "E",
+        "name": "Hook / Constraint (Indie-tauglicher Dreh)",
+        "die": "W12",
+        "entries": [
+          { "roll": 1, "label": "Ein Button weniger", "description": "Du entfernst eine Standardaktion und gewinnst dadurch Tiefe." },
+          { "roll": 2, "label": "Alles hat ein Gewicht", "description": "Inventar/Entscheidungen beeinflussen Bewegung, Sound oder Sichtbarkeit." },
+          { "roll": 3, "label": "Nur 60 Sekunden sicher", "description": "Sicherheit ist kurz; du planst um sichere Fenster herum." },
+          { "roll": 4, "label": "Du darfst nicht töten", "description": "Konfliktlösung über Umgehen, Verhandeln, Manipulieren." },
+          { "roll": 5, "label": "Die Welt merkt sich dich", "description": "Persistente Konsequenzen, NPCs reagieren auf Muster." },
+          { "roll": 6, "label": "Doppelte Perspektive", "description": "Zwei Ebenen (z.B. real/Traum) greifen mechanisch ineinander." },
+          { "roll": 7, "label": "Inventar ist ein Puzzle", "description": "Packing/Slots/Shapes sind echte Entscheidungen, nicht Nebenbei." },
+          { "roll": 8, "label": "Du spielst das Interface", "description": "UI-Elemente sind interaktiv und Teil der Mechanik." },
+          { "roll": 9, "label": "Asymmetrische Ressourcen", "description": "Du bist stark in X, schwach in Y; das bleibt konstant." },
+          { "roll": 10, "label": "Keine Karte, nur Hinweise", "description": "Orientierung über Landmarken, Notizen, Geräusche." },
+          { "roll": 11, "label": "Ein System lügt", "description": "Ein Feedbackkanal ist unzuverlässig; du lernst zu verifizieren." },
+          { "roll": 12, "label": "Klein, aber brutal sauber", "description": "Sehr kurzer Content, aber extrem poliert und skillbasiert." }
+        ]
+      },
+      {
+        "id": "F",
+        "name": "Signature Mechanic (Das Alleinstellungsmerkmal)",
+        "die": "W20",
+        "entries": [
+          { "roll": 1, "label": "Zeit zurückspulen (Kosten)", "description": "Rewind ist möglich, aber frisst eine Ressource oder erzeugt Schuld." },
+          { "roll": 2, "label": "Sound als Radar", "description": "Akustik liefert Navigation/Bedrohung; visuell bleibt reduziert." },
+          { "roll": 3, "label": "Licht ist Währung", "description": "Helligkeit = Ressourcenpool; Ausgeben macht Welt dunkler." },
+          { "roll": 4, "label": "Gesetze umschalten", "description": "Du togglest Weltregeln (Gravitation, Magnetismus, Moral)." },
+          { "roll": 5, "label": "Deck/Hand für Aktionen", "description": "Aktionen kommen aus Kartenhand; Build = Spielstil." },
+          { "roll": 6, "label": "Kettenreaktionen", "description": "Systeme koppeln stark; du baust Domino-Momente." },
+          { "roll": 7, "label": "Besitz ergreifen", "description": "Du wechselst Körper/Objekte mit klaren Limits." },
+          { "roll": 8, "label": "Verträge statt Loot", "description": "Upgrades sind Deals mit Nebenwirkungen." },
+          { "roll": 9, "label": "Zwei Charaktere, ein Input", "description": "Ein Steuerimpuls bewegt beide; Rätsel über Synchronität." },
+          { "roll": 10, "label": "Spuren zeichnen", "description": "Du hinterlässt Pfade (Faden, Farbe, Markierungen) als System." },
+          { "roll": 11, "label": "Welt ist ein Schaltkreis", "description": "Türen, Fallen, Energieflüsse; Routing ist Gameplay." },
+          { "roll": 12, "label": "Emotion als Stat", "description": "Stimmung beeinflusst verfügbare Optionen/Skills." },
+          { "roll": 13, "label": "Schatten-Partner", "description": "Ein Schatten/Clone wiederholt deine letzten Schritte (tool/bedrohung)." },
+          { "roll": 14, "label": "Umkehr-Ökonomie", "description": "Du wirst fürs Aufräumen/Reduzieren belohnt, nicht fürs Sammeln." },
+          { "roll": 15, "label": "Truth-Checking", "description": "Du bestätigst Fakten über mehrere Quellen; falsche Schlüsse kosten Zeit." },
+          { "roll": 16, "label": "Ritual-Crafting", "description": "Crafting ist Sequenz/Timing, nicht nur Rezeptliste." },
+          { "roll": 17, "label": "Wetter als Gegner", "description": "Dynamische Bedingungen ändern Regeln (Rutschen, Sicht, Geräusch)." },
+          { "roll": 18, "label": "Faltbare Karte", "description": "Level wird gefaltet/verschoben; Räume überlagern sich." },
+          { "roll": 19, "label": "Schuldenspirale (Run)", "description": "Mehr Power = mehr Verpflichtungen; du balancierst Risiko." },
+          { "roll": 20, "label": "Einfaches System, tiefe Kombos", "description": "Nur 2–3 Aktionen, aber emergente Interaktionen." }
+        ]
+      },
+      {
+        "id": "G",
+        "name": "Progression / Meta",
+        "die": "W12",
+        "entries": [
+          { "roll": 1, "label": "Run-basiert + Unlocks", "description": "Zwischen Runs neue Tools/Starter-Pakete." },
+          { "roll": 2, "label": "Wissensprogress", "description": "Du wirst besser, weil du Regeln/Secrets lernst." },
+          { "roll": 3, "label": "Skilltree (klein)", "description": "10–20 Nodes, klare Builds, keine Spreadsheet-Hölle." },
+          { "roll": 4, "label": "Base/Hub Ausbau", "description": "Hub liefert Komfort, nicht nur Power." },
+          { "roll": 5, "label": "Reputation", "description": "Fraktionen/NPCs öffnen Pfade statt Stats." },
+          { "roll": 6, "label": "Collection / Museum", "description": "Sammeln dient Story/Lore/Completion, nicht Grind." },
+          { "roll": 7, "label": "Werkzeuge statt Werte", "description": "Neue Interaktionen, keine reinen +10%." },
+          { "roll": 8, "label": "Zeitplan / Kalender", "description": "Tage strukturieren Ziele; Events verändern Prioritäten." },
+          { "roll": 9, "label": "Permadeath mit Vermächtnis", "description": "Char stirbt, Welt/Spuren bleiben." },
+          { "roll": 10, "label": "Episoden / Kapitel", "description": "Kurze, fokussierte Kapitel mit Twist pro Abschnitt." },
+          { "roll": 11, "label": "Case Files", "description": "Abgeschlossene Fälle geben neue Methoden/Beweismittel." },
+          { "roll": 12, "label": "Kein Meta", "description": "Alles ist im Moment; Progress ist Mastery." }
+        ]
+      },
+      {
+        "id": "H",
+        "name": "Kunststil / Präsentation",
+        "die": "W12",
+        "entries": [
+          { "roll": 1, "label": "Pixel (clean)", "description": "Lesbar, klare Silhouetten, restriktive Palette." },
+          { "roll": 2, "label": "Low-Poly", "description": "Form über Textur, starke Lichtstimmung." },
+          { "roll": 3, "label": "Handgezeichnet", "description": "Comic/Sketch, charmant, bewusst unperfekt." },
+          { "roll": 4, "label": "Minimal UI, starke Typo", "description": "Text/Icons tragen viel; Fokus auf Rhythmus." },
+          { "roll": 5, "label": "CRT/Retro-Tech", "description": "Scanlines/Monochrom-Feeling ohne Lesbarkeit zu zerstören." },
+          { "roll": 6, "label": "Paper / Diorama", "description": "Layered Cutouts, Miniatur-Vibe." },
+          { "roll": 7, "label": "Noir", "description": "High contrast, Schatten, reduzierte Farben." },
+          { "roll": 8, "label": "Biotech-Organic", "description": "Adern, Gewebe, weiche Formen, fremd-vertraut." },
+          { "roll": 9, "label": "Brutalist UI", "description": "Kantig, roh, funktional; bewusst „Tool“-haft." },
+          { "roll": 10, "label": "Cozy Pastell", "description": "Warm, weich, geringe Bedrohung, klare Formen." },
+          { "roll": 11, "label": "Surreal Collage", "description": "Unlogische Kombinationen als Stilmittel." },
+          { "roll": 12, "label": "One-Color Rule", "description": "Eine Leitfarbe dominiert; Variation über Wert/Material." }
+        ]
+      },
+      {
+        "id": "I",
+        "name": "Plattform / Input (Scope-Realität)",
+        "die": "W12",
+        "entries": [
+          { "roll": 1, "label": "PC (Keyboard+Mouse)", "description": "Hotkeys, Präzision, UI-lastige Systeme möglich." },
+          { "roll": 2, "label": "PC (Controller-first)", "description": "Lesbarkeit aus Distanz, wenige UI-Hürden." },
+          { "roll": 3, "label": "Steam Deck", "description": "Kurz-Sessions, große Buttons, Performance beachten." },
+          { "roll": 4, "label": "Web (Browser)", "description": "Instant Play, geringe Install-Hürde, simple Perf." },
+          { "roll": 5, "label": "Mobile Portrait", "description": "Einhand-Design, kurze Loops, klare Gesten." },
+          { "roll": 6, "label": "Mobile Landscape", "description": "Mehr Spielfläche, aber Input bleibt limitiert." },
+          { "roll": 7, "label": "Konsole (cert-light)", "description": "Controller, UI-Polish, klare Performance-Ziele." },
+          { "roll": 8, "label": "VR (minimal)", "description": "Eine starke Interaktion, keine Content-Masse." },
+          { "roll": 9, "label": "Single-Button", "description": "Timing/State-Machine trägt die Tiefe." },
+          { "roll": 10, "label": "Text-Input relevant", "description": "Notizen, Eingaben, Codes, Namen als Mechanik." },
+          { "roll": 11, "label": "Async Multiplayer (leicht)", "description": "Ghosts, Highscores, Seeds, Upload/Download." },
+          { "roll": 12, "label": "Local Coop", "description": "Geteilte Ziele, klare Rollen, wenig UI." }
+        ]
+      },
+      {
+        "id": "X",
+        "name": "Spice Malus (Indie-Flavor für den Pitch)",
+        "die": "W20",
+        "entries": [
+          { "roll": 1, "label": "Patch Notes sind Lore", "description": "Jedes Update ist in-world erklärt (1–2 Sätze)." },
+          { "roll": 2, "label": "Der Erzähler ist unzuverlässig", "description": "Tutorial/Tipps sind „schräg“, aber mechanisch korrekt." },
+          { "roll": 3, "label": "Ein Boss ist ein UI-Element", "description": "Der Endgegner ist ein System/Screen, nicht ein Monster." },
+          { "roll": 4, "label": "Alles hat einen Preis", "description": "Jede Hilfe kostet eine Ressource oder Konsequenz." },
+          { "roll": 5, "label": "Minimalismus mit Biss", "description": "Sehr wenig Content, aber jeder Raum ist bedeutend." },
+          { "roll": 6, "label": "Dein Savegame ist ein Objekt", "description": "Save/Load wird mechanisch (mit Risiko/Tradeoff)." },
+          { "roll": 7, "label": "Echte Aktenführung", "description": "Logs/Notizen sind Gameplay, nicht Deko." },
+          { "roll": 8, "label": "Welt reagiert auf Wiederholung", "description": "Wenn du routiniert wirst, wird das System klüger." },
+          { "roll": 9, "label": "Nur eine Musikspur", "description": "Ein Track, aber dynamische Layer je Zustand." },
+          { "roll": 10, "label": "Ein Tabu", "description": "Eine Aktion ist verboten; das Design zwingt Umdenken." },
+          { "roll": 11, "label": "Der Tutorial-Charakter stirbt", "description": "Früh wird klar: Fehler sind Teil der Erzählung." },
+          { "roll": 12, "label": "Gegenstände haben Charakter", "description": "Items sprechen/fordern; Effekte sind verhandelbar." },
+          { "roll": 13, "label": "Zwei Enden, beide falsch", "description": "Du wählst zwischen Übeln; Epilog ist Konsequenz." },
+          { "roll": 14, "label": "Seed ist ein Ritual", "description": "Runs starten mit kleiner Zeremonie statt Menü." },
+          { "roll": 15, "label": "Ein Raum wiederholt sich", "description": "Ein „Loop-Raum“ verändert sich subtil pro Besuch." },
+          { "roll": 16, "label": "Meta-Kommentar (sparsam)", "description": "Das Spiel weiß, dass du spielst – nur 2–3 Mal." },
+          { "roll": 17, "label": "Ein System ist elegant böse", "description": "Ein Mechanismus wirkt fair, hat aber eine versteckte Kante." },
+          { "roll": 18, "label": "Credits sind ein Level", "description": "Abspann ist interaktiv, aber kurz und würdig." },
+          { "roll": 19, "label": "Der Sound ist die Karte", "description": "Navigation geht primär über Audio-Feedback." },
+          { "roll": 20, "label": "Trailer Mode", "description": "Ein Button spielt 15 Sekunden repräsentatives Gameplay als Auto-Demo." }
+        ]
+      }
+    ]
+  }
+  

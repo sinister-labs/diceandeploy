@@ -1,0 +1,22 @@
+{
+  "tableGroups": [
+    {
+      "id": "default",
+      "name": "Dice & Deploy Tables",
+      "description": "Die Standard-Würfeltabellen für innovative Projektideen",
+      "file": "default.json"
+    },
+    {
+      "id": "indie",
+      "name": "Indie Game Tables",
+      "description": "Würfeltabellen für Indie-Game Ideen",
+      "file": "indie.json"
+    },
+    {
+      "id": "dev-tool-roulette",
+      "name": "Dev Tool Roulette",
+      "description": "Generiere kreative Developer Tool Ideen",
+      "file": "dev-tool-roulette.json"
+    }
+  ]
+}

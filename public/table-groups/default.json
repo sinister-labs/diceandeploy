@@ -1,0 +1,132 @@
+{
+  "name": "Dice & Deploy Tabellen",
+  "tables": [
+    {
+      "id": "A",
+      "name": "Produktkategorie",
+      "die": "W12",
+      "entries": [
+        { "roll": 1, "label": "Manager / Bibliothek", "description": "Verwaltung strukturierter Einträge mit Ansichten und Organisation." },
+        { "roll": 2, "label": "Editor / Builder", "description": "Interaktive Erstellung/Bearbeitung komplexerer Artefakte (Tabellen, Flows, Layouts usw.)." },
+        { "roll": 3, "label": "Generator", "description": "Regelbasierte Generierung von Inhalten/Strukturen basierend auf Benutzereingaben." },
+        { "roll": 4, "label": "Planner / Workflow", "description": "Schritt-/Zustandsgesteuerte Planung oder Prozessführung mit Checkpoints." },
+        { "roll": 5, "label": "Tracker / Logbuch", "description": "Erfassung von Ereignissen/Aktionen mit lesbarer Historie über die Zeit." },
+        { "roll": 6, "label": "Vergleichs- / Entscheidungstool", "description": "Optionen anhand von Kriterien vergleichen; Entscheidungshilfe ohne vollständige PM-Suite." },
+        { "roll": 7, "label": "Analytics / Insights", "description": "Leichtgewichtige Metriken/Einblicke aus benutzereingegebenen oder importierten Daten." },
+        { "roll": 8, "label": "Visualisierung / Explorer", "description": "Strukturen/Daten sichtbar machen (Graph, Zeitstrahl, Board usw.)." },
+        { "roll": 9, "label": "Kollaboration / Sharing", "description": "Teilen, Einreichungen und Beitragsabläufe (keine aufwendige Echtzeit erforderlich)." },
+        { "roll": 10, "label": "Marktplatz / Exchange", "description": "Listings + Angebot/Nachfrage + Matching (keine Zahlungsabwicklung erforderlich)." },
+        { "roll": 11, "label": "Control UI (Self-hosted)", "description": "UI zum Betrieb/Verwaltung eines lokalen oder selbst gehosteten Systems." },
+        { "roll": 12, "label": "Game / Simulation", "description": "Spielbare Mechanik oder Simulation." }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Domain / Thema",
+      "die": "W20",
+      "entries": [
+        { "roll": 1, "label": "Ingame Economy / Trading", "description": "Items, Skins, Inventare, Listings, Matching." },
+        { "roll": 2, "label": "Gaming Companion", "description": "Loadouts, Builds, Stats, Guides, Timer." },
+        { "roll": 3, "label": "Pen & Paper / Tabletop Tools", "description": "Helfer für RPGs, Kampagnen, Tabellen, Session-Vorbereitung." },
+        { "roll": 4, "label": "KI / Prompts / Agent Workflows", "description": "Prompt-Bibliotheken, Evaluierung, Workflows (kein Model-Hosting erforderlich)." },
+        { "roll": 5, "label": "Self-Hosting / Home Lab", "description": "UIs für lokale Services, Dashboards für Homelab-Betrieb." },
+        { "roll": 6, "label": "Open Source / Repo Workflow", "description": "Issues, Changelogs, Releases, Beitrags-Tooling." },
+        { "roll": 7, "label": "Produktivität", "description": "Kleine, konkrete Reibungsreduzierer für Arbeit/Leben." },
+        { "roll": 8, "label": "Lernen / Spaced Repetition / Übung", "description": "Übungsschleifen, Drills, Karteikarten, Lernhilfen." },
+        { "roll": 9, "label": "Strukturiertes Wissen & Notizen", "description": "Snippets, Patterns, Entscheidungslogs, strukturierte Notizen." },
+        { "roll": 10, "label": "Datenorganisation", "description": "Sammlungen, Taxonomien, Kategorisierungssysteme." },
+        { "roll": 11, "label": "Community & Beiträge", "description": "Einreichung, Kuratierung, Review, Veröffentlichung." },
+        { "roll": 12, "label": "Kreatives Schreiben / Worldbuilding", "description": "Weltbibeln, Story-Elemente, strukturierte Lore." },
+        { "roll": 13, "label": "Musik/Audio Utilities", "description": "Übungstools, Setlists, Routinen (web-first)." },
+        { "roll": 14, "label": "Prozessvisualisierung", "description": "Flows, Zeitlinien, Abhängigkeiten, Prozess-Maps." },
+        { "roll": 15, "label": "Projekt/Hackathon Planung", "description": "Boards, Scoping, Rituale, Timeboxing-Helfer." },
+        { "roll": 16, "label": "Privacy / Local-first", "description": "Lokal bleiben; Datenexposition minimieren; Privacy-First UX." },
+        { "roll": 17, "label": "Retro / Nostalgie-Thema", "description": "Retro-Ästhetik/Thema ohne Usability zu brechen." },
+        { "roll": 18, "label": "Automation Orchestration (Light)", "description": "Regel-/Trigger-UI ohne Integrations-Hölle." },
+        { "roll": 19, "label": "Utilities für Content Creators", "description": "Assets, Templates, Publishing-Checklisten, Workflows." },
+        { "roll": 20, "label": "Zufällig generiertes Setting", "description": "Flavour/Thema ist zufällig; Funktionalität bleibt solide." }
+      ]
+    },
+    {
+      "id": "D",
+      "name": "Kernfunktionen (1)",
+      "die": "W20",
+      "entries": [
+        { "roll": 1, "label": "CRUD", "description": "Create/Read/Update/Delete als primäre Fähigkeit." },
+        { "roll": 2, "label": "Kategorisieren (Tags/Labels)", "description": "Tags oder Labels als First-Class-Struktur hinzufügen/pflegen." },
+        { "roll": 3, "label": "Suchen & Filtern", "description": "Einträge schnell per Text/Filter finden." },
+        { "roll": 4, "label": "Sortieren & Priorisieren", "description": "Ordnung, Ranking, Scoring oder Prioritätsansichten." },
+        { "roll": 5, "label": "Versionierung / Revisionshistorie", "description": "Snapshots oder Revisionen über die Zeit verfolgt." },
+        { "roll": 6, "label": "Diff / Vergleich", "description": "Zwei Versionen/Einträge vergleichen (Text-/Feld-Level-Diff)." },
+        { "roll": 7, "label": "Import", "description": "Daten einbringen (JSON/CSV/Markdown/etc.)." },
+        { "roll": 8, "label": "Export", "description": "Daten ausgeben (JSON/CSV/PDF/Print/etc.)." },
+        { "roll": 9, "label": "Validierung & Constraints", "description": "Regeln durchsetzen; umsetzbare Validierung bieten." },
+        { "roll": 10, "label": "Templates / Presets", "description": "Vordefinierte Strukturen, von denen Benutzer starten können." },
+        { "roll": 11, "label": "Generator (Regelbasiert)", "description": "Outputs mittels deterministischer Regeln generieren." },
+        { "roll": 12, "label": "Randomizer (Kontrolliert)", "description": "Würfel/Zufälligkeit mit Leitplanken; optionaler Seed." },
+        { "roll": 13, "label": "Visualisierung", "description": "Board-/Zeitstrahl-/Graph-Ansichten." },
+        { "roll": 14, "label": "Simulation", "description": "Zustandsübergänge und Ergebnisse (leichtgewichtig)." },
+        { "roll": 15, "label": "Matching / Pairing", "description": "Angebot/Nachfrage paaren, A/B-Kompatibilität usw." },
+        { "roll": 16, "label": "Sharing", "description": "Via Link/Export-Bundle teilen; keine aufwendige Echtzeit erforderlich." },
+        { "roll": 17, "label": "Review / Approval", "description": "Einreichen → Review → Approve/Publish-Flows." },
+        { "roll": 18, "label": "Audit / Quality Checks", "description": "Gesundheits-/Konsistenzprüfungen für den Benutzer sichtbar." },
+        { "roll": 19, "label": "Konfiguration", "description": "Benutzerkonfigurierbare Regeln/Profile/Einstellungen." },
+        { "roll": 20, "label": "Saved Views", "description": "Gespeicherte Ansichten (Filter/Sort/Gruppe) als wiederverwendbare Arbeitsmodi." }
+      ]
+    },
+    {
+      "id": "D2",
+      "name": "Workstyle / UX-Mechanik (2)",
+      "die": "W20",
+      "entries": [
+        { "roll": 1, "label": "Command Palette", "description": "Ctrl+K (oder /) öffnet eine Command Palette für Kernaktionen." },
+        { "roll": 2, "label": "Split View", "description": "Liste links, Detail rechts (oder oben/unten) als permanenter Arbeitsmodus." },
+        { "roll": 3, "label": "Board ist Primary", "description": "Die Hauptansicht ist ein Board (z.B. Kanban) statt einer Tabelle/Liste." },
+        { "roll": 4, "label": "Timeline ist Primary", "description": "Die Hauptansicht ist eine Timeline/Chronologie statt einer Tabelle/Liste." },
+        { "roll": 5, "label": "Cards/List Toggle", "description": "Zwischen Karten- und Listenansicht umschalten (gleiche Daten, andere Wahrnehmung)." },
+        { "roll": 6, "label": "Quick Capture Mode", "description": "Eine Eingabezeile/Hotkey ist der schnellste Weg, Inhalte zu erfassen." },
+        { "roll": 7, "label": "Bulk Edit Light", "description": "Eine Massenaktion ist erlaubt (nur 1–2 Felder wie Tag/Status/Priority)." },
+        { "roll": 8, "label": "Keyboard-first Flow", "description": "Durchgängiger Fokus-Flow + 3–5 Shortcuts für Kernaktionen." },
+        { "roll": 9, "label": "Search is Home", "description": "Startansicht ist Suchfeld + Ergebnisse; Navigation entsteht aus Search/Filter." },
+        { "roll": 10, "label": "Pinned Items", "description": "Einträge können oben fest angepinnt werden (unabhängig von Sortierung)." },
+        { "roll": 11, "label": "Merge Assistant", "description": "Ein einfacher Guided-Flow zum Zusammenführen von Duplikaten." },
+        { "roll": 12, "label": "Draft Gate", "description": "Eintrag wird erst 'gültig', wenn er benannt/klassifiziert ist (sanfte UI-Gate)." },
+        { "roll": 13, "label": "Explain Mode", "description": "Ein Schalter erklärt kurz, warum etwas so dargestellt wird (1 Zeile pro View)." },
+        { "roll": 14, "label": "Preview then Apply", "description": "Änderungen werden zuerst in einer Preview gezeigt, dann übernommen (für Core-Aktionen)." },
+        { "roll": 15, "label": "Focus Mode", "description": "Nur ein Element im Fokus, mit Next/Prev Navigation (für Deep Work)." },
+        { "roll": 16, "label": "Rules-as-UI", "description": "Regeln werden als UI-Controls sichtbar (Schalter/Slider), die Verhalten beeinflussen." },
+        { "roll": 17, "label": "Theme Pack", "description": "Zusätzliches Theme/Style-Pack (nicht nur Copy), um den Charakter zu ändern." },
+        { "roll": 18, "label": "Safe Mode", "description": "Schalter: zeigt Warnungen/Validierung strenger und prominenter." },
+        { "roll": 19, "label": "Session Memory", "description": "Letzte View/Filter/Sort wird beim Reload wiederhergestellt (qualitätvoll, nicht spooky)." },
+        { "roll": 20, "label": "Guided Demo Button", "description": "Ein Button führt durch den Core-Flow (Mini-Tour), ohne Story-Overhead." }
+      ]
+    },
+    {
+      "id": "X",
+      "name": "Spice Malus (Entwicklungs-Flavor)",
+      "die": "W20",
+      "entries": [
+        { "roll": 1, "label": "Patch Notes oder es ist nicht passiert", "description": "In-App-Panel mit den neuesten Änderungen (je 1 Satz, handgeschrieben)." },
+        { "roll": 2, "label": "Loading Screen Lore", "description": "Beim Laden/Refresh kurze Lore/Tip-Zeile in der Stimme deiner App anzeigen (≤ 80 Zeichen)." },
+        { "roll": 3, "label": "Der Auditor", "description": "Kleine Audit-Box mit 3–5 einfachen Qualitätschecks für deine Daten hinzufügen." },
+        { "roll": 4, "label": "Fehler sind NPCs", "description": "Fehler/Warnungen werden als NPC-Bericht geliefert (trotzdem klar + umsetzbar)." },
+        { "roll": 5, "label": "Dungeon Master Copy", "description": "Alle UI-Texte sind in DM-Stimme (gleiche Funktionalität, anderer Ton)." },
+        { "roll": 6, "label": "90er Shareware Vibe", "description": "UI-Texte/Labels fühlen sich an wie alte Tools (keine echten Einschränkungen)." },
+        { "roll": 7, "label": "Bürokratie-Simulator", "description": "UI-Texte sind übermäßig formal/amtlich (Amtsdeutsch-Style)." },
+        { "roll": 8, "label": "One-Liner Hilfe", "description": "Jede Hauptansicht hat genau eine kurze Erklärungszeile (≤ 120 Zeichen)." },
+        { "roll": 9, "label": "Geheimer Handshake", "description": "Ein custom Key-Code schaltet einen Fun-Modus um (Skin/Text-Voice). Keine geschützten Sequenzen erforderlich." },
+        { "roll": 10, "label": "Achievement System", "description": "5 lokale Achievements hinzufügen, die echte Nutzung belohnen (kein Grind)." },
+        { "roll": 11, "label": "Täglicher Fluch", "description": "Jede Session aktiviert eine harmlose Style-/Copy-Macke (nur UI, bricht keine Funktion)." },
+        { "roll": 12, "label": "Credits mit Rollen", "description": "Eine Credits-Seite listet dich mit verspielten Rollen (z.B. Architect, Bug Whisperer)." },
+        { "roll": 13, "label": "Session-Titel", "description": "Jede Session bekommt einen automatisch generierten augenzwinkernden Titel im Header." },
+        { "roll": 14, "label": "Stimmungs-Toggle", "description": "Zwischen zwei Schreibstimmen umschalten (Seriös vs Verspielt) in der gesamten UI." },
+        { "roll": 15, "label": "Der Schreiber", "description": "In-App-Chronik zeigt die letzten 20 Benutzeraktionen als kurze Log-Zeilen." },
+        { "roll": 16, "label": "Verfluchte Defaults", "description": "3 Defaults wählen, die ungewöhnlich-aber-sinnvoll sind, konsistent mit dem Thema." },
+        { "roll": 17, "label": "Boss Fight (Edge Case)", "description": "Einen fiesen Edge Case definieren und ihn am Ende sauber lösen (Demo oder Test)." },
+        { "roll": 18, "label": "Verstecktes Debug-Panel", "description": "Ein verstecktes Dev-Overlay zeigt relevante State/Settings lesbar an." },
+        { "roll": 19, "label": "Namens-Thema", "description": "Interne Namen (Components/Routes/Variables) folgen einem konsistenten Thema." },
+        { "roll": 20, "label": "Trailer Mode", "description": "Ein Button führt eine 10–20s Auto-Demo des Kern-Flows für Show-and-Tell aus." }
+      ]
+    }
+  ]
+}
