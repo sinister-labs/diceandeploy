@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Textarea } from "@/components/ui/textarea";
@@ -8,6 +8,7 @@ import { generateProjectIdea } from "@/lib/openai";
 import { RotateCcw, Save, History, ChevronDown, ChevronUp, Sparkles, Loader2 } from "lucide-react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+import confetti from "canvas-confetti";
 import type { RollResult, Session } from "@/types/tables";
 
 interface SummaryProps {
@@ -23,6 +24,39 @@ export function Summary({ results, onStartOver }: SummaryProps) {
   const [generatedIdea, setGeneratedIdea] = useState<string | null>(null);
   const [isGenerating, setIsGenerating] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const confettiTriggered = useRef(false);
+
+  // Celebration confetti on mount
+  useEffect(() => {
+    if (confettiTriggered.current) return;
+    confettiTriggered.current = true;
+
+    const duration = 3000;
+    const end = Date.now() + duration;
+
+    const frame = () => {
+      confetti({
+        particleCount: 3,
+        angle: 60,
+        spread: 55,
+        origin: { x: 0, y: 0.7 },
+        colors: ['#8b5cf6', '#06b6d4', '#f59e0b', '#10b981']
+      });
+      confetti({
+        particleCount: 3,
+        angle: 120,
+        spread: 55,
+        origin: { x: 1, y: 0.7 },
+        colors: ['#8b5cf6', '#06b6d4', '#f59e0b', '#10b981']
+      });
+
+      if (Date.now() < end) {
+        requestAnimationFrame(frame);
+      }
+    };
+
+    frame();
+  }, []);
 
   useEffect(() => {
     setSessions(getSessions());
@@ -54,7 +88,7 @@ export function Summary({ results, onStartOver }: SummaryProps) {
   return (
     <div className="w-full max-w-7xl mx-auto space-y-6">
       <div className="text-center space-y-2">
-        <h1 className="text-4xl font-bold">Dein Dice & Deploy Projekt</h1>
+        <h1 className="text-4xl font-bold">🎉 Dein Dice & Deploy Projekt</h1>
         <p className="text-muted-foreground">
           Das haben die Würfel für dein Projekt entschieden!
         </p>
