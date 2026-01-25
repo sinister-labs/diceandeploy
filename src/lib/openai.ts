@@ -1,11 +1,24 @@
 import OpenAI from "openai";
 import type { RollResult } from "@/types/tables";
 
+const SYSTEM_PROMPT = `Du bist ein erfahrener Hackathon-Mentor und Startup-Coach.
+
+Deine Aufgabe: Aus zufälligen Würfelergebnissen konkrete, baubare Projektideen entwickeln.
+
+REGELN:
+- Jede Idee muss in 24-48h umsetzbar sein (Hackathon-Scope)
+- Fokus auf ein CORE Feature, nicht Feature-Bloat
+- Technisch realistisch für ein kleines Team
+- Der "Spice Malus" ist PFLICHT und macht das Projekt einzigartig
+- Schreib wie ein begeisterter Mentor, nicht wie eine KI
+
+STIL:
+- Kurz und knackig
+- Konkrete Beispiele statt Abstraktion
+- Enthusiasm > Formalität`;
+
 /**
  * Generate a concrete project idea based on roll results and user notes
- * @param results Array of roll results
- * @param notes User's additional notes and ideas
- * @returns Generated project idea from OpenAI
  */
 export async function generateProjectIdea(
   results: RollResult[],
@@ -21,56 +34,51 @@ export async function generateProjectIdea(
 
   const openai = new OpenAI({
     apiKey,
-    dangerouslyAllowBrowser: true, // Note: In production, use a backend proxy
+    dangerouslyAllowBrowser: true,
   });
 
-  // Format the roll results for the prompt
+  // Format results more concisely
   const resultsText = results
-    .map((result) => {
-      return `- ${result.tableName}: ${result.entry.label}\n  ${result.entry.description}`;
-    })
-    .join("\n\n");
+    .map((r) => `• ${r.tableName}: "${r.entry.label}" — ${r.entry.description}`)
+    .join("\n");
 
-  const prompt = `
-## Würfelergebnisse:
+  const userNotes = notes?.trim() 
+    ? `\n\nDER NUTZER HAT FOLGENDE IDEEN/WÜNSCHE:\n${notes}`
+    : "";
+
+  const prompt = `WÜRFELERGEBNISSE:
 ${resultsText}
+${userNotes}
 
-## Notizen des Nutzers:
-${notes || "Keine zusätzlichen Notizen"}
+---
 
-## Aufgabe:
-Erstelle eine konkrete Projektidee, die:
-1. Alle Würfelergebnisse sinnvoll integriert
-2. Die Notizen des Nutzers berücksichtigt
-3. Praktisch umsetzbar ist
-4. Einen klaren Produktfokus hat
-5. Die "Spice Malus" kreativ einbindet
+Entwickle EINE konkrete Projektidee. Formatiere so:
 
-Antworte auf Deutsch mit folgender Struktur:
-- **Projektname**: Ein einprägsamer Name
-- **Kurzbeschreibung**: 2-3 Sätze zur Kernidee
-- **Einfache Erklärung**: Beschreibe das Produkt als würdest du es einem Freund erklären der nichts von dem Thema weiß in 1-2 Sätzen.
-- **Werbungstext**: Ein kurzer Werbungstext für das Produkt in 1-2 Sätzen.
-- **Hauptfunktionen**: Die wichtigsten Features kurz umrissen
-- **Besonderheit**: Wie die "Spice Malus" umgesetzt wird
+## [Projektname] [passendes Emoji]
 
+**Elevator Pitch:** [1-2 Sätze die das Projekt erklären — so dass es jeder versteht]
 
-Sei kreativ, aber realistisch! Halte dich kurz und präzise!`;
+**Was es macht:**
+[3-4 Bullet Points mit den Kern-Features — konkret, nicht abstrakt]
+
+**Der Twist (Spice Malus):**
+[Wie der gewürfelte Spice Malus das Projekt besonders macht — sei kreativ!]
+
+**Tech-Stack Empfehlung:**
+[Kurze Empfehlung was sich eignet, 1-2 Zeilen]
+
+**Sofort loslegen:**
+[Der erste konkrete Schritt um heute anzufangen]`;
 
   try {
     const completion = await openai.chat.completions.create({
-      model: "gpt-5.1",
+      model: "gpt-4o-mini",
+      temperature: 0.8,
+      max_tokens: 800,
       messages: [
-        {
-          role: "system",
-          content:
-            "Du bist ein kreativer Produktberater, der aus zufälligen Würfelergebnissen konkrete, umsetzbare Projektideen entwickelt. Antworte immer auf Deutsch.",
-        },
-        {
-          role: "user",
-          content: prompt,
-        },
-      ]
+        { role: "system", content: SYSTEM_PROMPT },
+        { role: "user", content: prompt },
+      ],
     });
 
     return completion.choices[0]?.message?.content || "Keine Antwort erhalten.";
