@@ -1,12 +1,12 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef, useCallback } from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { WizardStep } from "@/components/WizardStep";
-import { DiceRoll } from "@/components/DiceRoll";
+import { DiceRoll, type DiceRollHandle } from "@/components/DiceRoll";
 import { ResultCard } from "@/components/ResultCard";
 import { Summary } from "@/components/Summary";
 import { loadTableGroupIndex, loadTableGroup, getEntryByRoll } from "@/lib/dice";
-import { Dices, ChevronRight } from "lucide-react";
+import { Dices, ChevronRight, Keyboard } from "lucide-react";
 import type { TablesData, Table, RollResult, TableGroupMeta } from "@/types/tables";
 
 type WizardStepConfig = {
@@ -20,6 +20,8 @@ function App() {
   const [currentStep, setCurrentStep] = useState(0); // 0 = welcome, 1-N = rolling steps, N+1 = summary
   const [results, setResults] = useState<RollResult[]>([]);
   const [currentRoll, setCurrentRoll] = useState<number | null>(null);
+
+  const diceRollRef = useRef<DiceRollHandle>(null);
 
   // Generate wizard steps dynamically from loaded tables
   const wizardSteps: WizardStepConfig[] = tables?.tables.map((table) => ({
@@ -117,6 +119,60 @@ function App() {
     setResults([]);
     setCurrentRoll(null);
   };
+
+  // Keyboard shortcuts
+  const handleKeyDown = useCallback((event: KeyboardEvent) => {
+    // Don't trigger shortcuts when typing in input fields
+    const target = event.target as HTMLElement;
+    if (target.tagName === 'INPUT' || target.tagName === 'TEXTAREA' || target.isContentEditable) {
+      return;
+    }
+
+    const isWizardStep = currentStep > 0 && currentStep <= wizardSteps.length;
+
+    switch (event.code) {
+      case 'Space':
+        // Space = Roll dice (only during wizard steps)
+        if (isWizardStep && diceRollRef.current && !diceRollRef.current.isRolling) {
+          event.preventDefault();
+          diceRollRef.current.triggerRoll();
+        }
+        break;
+
+      case 'KeyR':
+        // R = Re-roll (only when we have a roll already)
+        if (isWizardStep && currentRoll !== null && diceRollRef.current && !diceRollRef.current.isRolling) {
+          event.preventDefault();
+          diceRollRef.current.triggerRoll();
+        }
+        break;
+
+      case 'Enter':
+        // Enter = Next step (only when we have a roll)
+        if (isWizardStep && currentRoll !== null) {
+          event.preventDefault();
+          handleNext();
+        } else if (currentStep === 0 && selectedTableGroupId && tables) {
+          // On welcome screen, start rolling
+          event.preventDefault();
+          handleStartRolling();
+        }
+        break;
+
+      case 'Escape':
+        // Escape = Go back / Start over
+        if (currentStep > 0) {
+          event.preventDefault();
+          handleStartOver();
+        }
+        break;
+    }
+  }, [currentStep, currentRoll, wizardSteps.length, selectedTableGroupId, tables]);
+
+  useEffect(() => {
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [handleKeyDown]);
 
   // Loading state
   if (tableGroups.length === 0) {
@@ -242,6 +298,7 @@ function App() {
 
       <WizardStep stepNumber={currentStep} totalSteps={wizardSteps.length}>
         <DiceRoll
+          ref={diceRollRef}
           tableName={currentTable.name}
           die={currentTable.die}
           onRoll={handleRoll}
@@ -260,11 +317,21 @@ function App() {
               />
               <Button onClick={handleNext} size="lg" className="w-full">
                 Nächster Schritt
+                <kbd className="ml-2 px-1.5 py-0.5 text-xs bg-primary-foreground/20 rounded">Enter</kbd>
               </Button>
             </>
           ) : null;
         })()}
       </WizardStep>
+
+      {/* Keyboard shortcuts legend */}
+      <div className="fixed bottom-4 left-1/2 -translate-x-1/2 flex items-center gap-4 px-4 py-2 bg-muted/80 backdrop-blur-sm rounded-full text-xs text-muted-foreground">
+        <Keyboard className="h-3.5 w-3.5" />
+        <span><kbd className="px-1 py-0.5 bg-background rounded text-[10px]">Space</kbd> Würfeln</span>
+        <span><kbd className="px-1 py-0.5 bg-background rounded text-[10px]">R</kbd> Nochmal</span>
+        <span><kbd className="px-1 py-0.5 bg-background rounded text-[10px]">Enter</kbd> Weiter</span>
+        <span><kbd className="px-1 py-0.5 bg-background rounded text-[10px]">Esc</kbd> Zurück</span>
+      </div>
     </div>
   );
 }
